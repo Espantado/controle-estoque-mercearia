@@ -1,6 +1,6 @@
 # Lista 5 — Controle de Estoque da Mercearia
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Controle de estoque de 5 produtos de uma mercearia: cadastra a quantidade inicial,
